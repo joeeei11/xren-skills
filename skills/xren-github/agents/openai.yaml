@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xren-Github"
+  short_description: "Git initialization and safe GitHub source delivery"
+  default_prompt: "Initialize Git, prepare a fact-based README, audit the delivery set, and prepare a safe GitHub push."

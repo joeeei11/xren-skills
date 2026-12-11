@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xren-status"
+  short_description: "Plain-Chinese project progress dashboard"
+  default_prompt: "Set up or update the project dashboard."
